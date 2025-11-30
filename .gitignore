@@ -1,0 +1,5 @@
+node_modules/
+lec-git-backup/
+dist/
+.env
+# Add other common ignores
